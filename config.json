@@ -1,6 +1,6 @@
 {
   "serverMode": "shadow",
-  "serverMode2": "on",
+  "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
   "noticeId": 15,
