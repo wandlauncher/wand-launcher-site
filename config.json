@@ -3,15 +3,15 @@
   "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
-  "noticeId": 17,
-  "noticeTitle": "1.0.19 업데이트 안내",
-  "noticeTitleEn": "Update 1.0.19",
-  "notice": "스토어에 올라갔어요. 업데이트하고 즐겨 주세요!\n\n★ 전투력 계산이 바뀌었어요\n공격력 × 지속력(성벽·느려짐 등)으로 계산해요. 숫자가 줄어 보여도 실제 힘은 그대로예요. 추천 전투력도 같은 기준으로 바뀌었어요.\n\n· 궁극기 강화 (피해형 3배 · 유틸형 1.5배 · 타격마다 치명타)\n· 연속 처치 콤보 + 스테이지 골드 보너스 (최대 +10%)\n· 10스테이지 클리어 선물: 전설 장비 (이미 깬 분도 로비에서 받아요)\n· 강화 선택 [다시 뽑기]에 주력 원소 카드 보장\n· 황금 동굴이 내 진도에 맞춰 골드 크게\n· 상세 능력치 창 (장비 탭 > 능력치) · 마법 칸 한 번 눌러 현황 보기\n· 결과 화면 간단 딜표 · 원소별 치명타 색 · 글씨 크게\n· 옵션 > 정보 [계정 삭제 요청]\n\n★ 조정: 탑 51층·무한 도전 41라운드·61스테이지 이후가 더 어려워지고, 요일 던전·지네 토벌은 쉬워졌어요. (이미 깬 층·보상은 그대로)\n\n☆ Google 로그인이 안 되던 문제도 고쳤어요. 게스트로 하고 계셨다면 옵션 > 저장에서 Google 계정을 연동해 주세요 (처음 연동하면 마법사 소환권 5장).\n\n☆ 불편한 점이나 건의 사항이 있으시면 언제든 디스코드 또는 wandlauncher@gmail.com 으로 편하게 문의해 주세요!",
-  "noticeEn": "Now on the store. Update and enjoy!\n\n* New Power formula\nPower is now Attack x Endurance (wall, slows, etc). The number may look smaller, but your real strength is the same. Recommended Power uses the same rule.\n\n- Stronger Ultimates (damage 3x, utility 1.5x, crits per hit)\n- Kill streak combo + stage gold bonus (up to +10%)\n- Stage 10 gift: a Legendary gear (already past it? claim it in the lobby)\n- Rerolls always include a main-element card\n- Golden Cave scales with your progress\n- Detailed stats (Gear tab > Stats) and tap a skill slot to view it\n- Damage summary, element crit colors, larger text\n- Options > Info [Account deletion request]\n\n* Balance: Tower 51+, Endless 41+ and Stage 61+ are harder; Daily Dungeon and Centipede are easier. (Cleared floors and rewards stay.)\n\n* Google sign-in is fixed too. If you play as a Guest, link your Google account in Options > Save (5 Summon Tickets for your first link).\n\n* Any issues or suggestions? Reach us anytime on Discord or at wandlauncher@gmail.com!",
+  "noticeId": 18,
+  "noticeTitle": "1.0.20 업데이트 · 공습 모드 테스트",
+  "noticeTitleEn": "Update 1.0.20 · Air Raid test",
+  "notice": "스토어에 올라갔어요. 업데이트하고 즐겨 주세요!\n\n★ 새 모드 '공습' 일주일 테스트 (12월 11일까지)\n모험 탭 > 공습 (15스테이지 이후)\n사방에서 몰려오는 적을 피해 마법사를 직접 움직이며 끝까지 버텨요. 경험치 구슬로 레벨업하고 강화 카드를 골라요.\n· 테스트 기간엔 활동력 없이 무제한!\n· 하루 한 번 참여 보상: 골드 5만 · 강화 가루 5천 · 마나 결정 20\n· 테스트 기간 기록·성좌판은 정식 출시 때 초기화돼요 (받은 보상은 그대로)\n\n★ 겨울 눈썰매 축제가 12월 17일까지 연장됐어요!\n\n· 보조 마법사 협공 · 합동 궁극기 · 동행 마도구\n· 원소 조합 피해 강화\n· 고른 배속 기억 · 지네 토벌도 배속\n· 요일 던전 소탕도 승리로 인정\n\n★ 조정: 폭발 슬라임 폭발 약하게 · 90스테이지·탑 60층·무한 도전 41라운드 이후 조금 어렵게\n\n☆ 불편한 점이나 건의 사항이 있으시면 언제든 디스코드 또는 wandlauncher@gmail.com 으로 편하게 문의해 주세요!",
+  "noticeEn": "Now on the store. Update and enjoy!\n\n* New mode \"Air Raid\" - 1-week test (until Dec 11)\nAdventure tab > Air Raid (after Stage 15)\nMove your mage, dodge enemies coming from every side and survive as long as you can. Level up with XP orbs and pick upgrade cards.\n- Free and unlimited during the test (no stamina)\n- Daily reward: 50,000 gold, 5,000 enhance dust, 20 mana crystals\n- Test records and the Star Chart reset at full launch (rewards stay)\n\n* The Winter Sled Festival is extended until Dec 17!\n\n- Support mage co-attacks, joint Ultimate, companion relics\n- Stronger element combos\n- Battle speed is remembered, Centipede Hunt gets speed-up\n- Daily Dungeon sweeps count as wins\n\n* Balance: weaker slime explosions; Stage 90+, Tower 60+ and Endless 41+ are a bit harder\n\n* Any issues or suggestions? Reach us anytime on Discord or at wandlauncher@gmail.com!",
   "maintenanceText": "",
   "maintenanceTextEn": "",
   "minVersion": "1.0.15",
-  "latestVersion": "1.0.19",
+  "latestVersion": "1.0.20",
   "guestLinkNotice": 1,
   "miniEventId": 1,
   "miniEventStart": "2026-11-27",
@@ -142,5 +142,7 @@
   ],
   "hallOfFame": [
     "2026-11-20|빈이|처음으로 60스테이지 정복|First to clear stage 60|12"
-  ]
+  ],
+  "survivalTest": true,
+  "survivalTestEnd": "2026-12-11"
 }
