@@ -3,15 +3,15 @@
   "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
-  "noticeId": 18,
-  "noticeTitle": "1.0.20 업데이트",
-  "noticeTitleEn": "Update 1.0.20",
-  "notice": "스토어에 올라갔어요! 1.0.20 으로 업데이트해야 새 모드 '공습'을 할 수 있어요.\n\n★ 새 모드 '공습' 일주일 테스트 (12월 11일까지)\n모험 탭 > 공습 (15스테이지 이후)\n사방에서 몰려오는 적을 피해 마법사를 직접 움직이며 끝까지 버텨요. 경험치 구슬로 레벨업하고 강화 카드를 골라요.\n· 테스트 기간엔 활동력 없이 무제한!\n· 하루 한 번 참여 보상: 골드 5만 · 강화 가루 5천 · 마나 결정 20\n· 테스트 기간 기록·성좌판은 정식 출시 때 초기화돼요 (받은 보상은 그대로)\n\n★ 겨울 눈썰매 축제가 12월 17일까지 연장됐어요!\n\n· 보조 마법사 협공 · 합동 궁극기 · 동행 마도구\n· 원소 조합 피해 강화\n· 고른 배속 기억 · 지네 토벌도 배속\n· 요일 던전 소탕도 승리로 인정\n\n★ 조정: 폭발 슬라임 폭발 약하게 · 90스테이지·탑 60층·무한 도전 41라운드 이후 조금 어렵게\n\n☆ 불편한 점이나 건의 사항이 있으시면 언제든 디스코드 또는 wandlauncher@gmail.com 으로 편하게 문의해 주세요!",
-  "noticeEn": "Now on the store! Update to 1.0.20 to play the new Air Raid mode.\n\n* New mode \"Air Raid\" - 1-week test (until Dec 11)\nAdventure tab > Air Raid (after Stage 15)\nMove your mage, dodge enemies coming from every side and survive as long as you can. Level up with XP orbs and pick upgrade cards.\n- Free and unlimited during the test (no stamina)\n- Daily reward: 50,000 gold, 5,000 enhance dust, 20 mana crystals\n- Test records and the Star Chart reset at full launch (rewards stay)\n\n* The Winter Sled Festival is extended until Dec 17!\n\n- Support mage co-attacks, joint Ultimate, companion relics\n- Stronger element combos\n- Battle speed is remembered, Centipede Hunt gets speed-up\n- Daily Dungeon sweeps count as wins\n\n* Balance: weaker slime explosions; Stage 90+, Tower 60+ and Endless 41+ are a bit harder\n\n* Any issues or suggestions? Reach us anytime on Discord or at wandlauncher@gmail.com!",
+  "noticeId": 19,
+  "noticeTitle": "1.0.21 업데이트",
+  "noticeTitleEn": "Update 1.0.21",
+  "notice": "스토어에 1.0.21 이 올라갔어요! 업데이트하고 새 내용을 즐겨 주세요.\n\n★ 마법사 목소리\n신화·레전드 마법사가 소환·궁극기·대사에서 말해요 (한국어·영어). 전투 탭에서 마법사 그림을 눌러 보세요!\n(음량은 옵션의 효과음 음량을 따라요)\n\n★ 스토리\n도망친 공허의 마왕을 쫓아 20장까지! 장이 열릴 때 대화와 보스 한마디가 나와요 (음성 포함).\n지난 장면은 마법서 > 도감 > 이야기에서 다시 볼 수 있어요.\n\n★ 초반 여정 2~10스테이지\n10스테이지를 처음 깨면 마법사 소환 100회!\n(이미 지나간 스테이지의 선물은 지급되지 않아요)\n\n★ 5스테이지 특별 스테이지 · 공습 모드 다듬기(지형지물·마법사 방향·별 연구)\n\n☆ 진행 중: 공습 테스트 (12월 11일까지) · 겨울 눈썰매 축제 (12월 17일까지)",
+  "noticeEn": "Update 1.0.21 is now on the store! Update and enjoy the new content.\n\n* Mage voices\nMythic and Legendary mages now speak on summon, Ultimate and chat (Korean and English). Tap your mage in the Battle tab!\n(Volume follows the sound effects volume in Options)\n\n* Story\nChase the fleeing Void Demon King through 20 chapters, with voiced chapter scenes and boss lines.\nReplay past scenes in Grimoire > Lore > Story.\n\n* Early journey, stages 2-10\nClear stage 10 for the first time to get 100 mage summons!\n(Gifts for stages you already cleared are not given)\n\n* Special stage 5 · Air Raid polish (terrain, mage facing, Star Research)\n\n* Ongoing: Air Raid test (until Dec 11) · Winter Sled Festival (until Dec 17)",
   "maintenanceText": "",
   "maintenanceTextEn": "",
   "minVersion": "1.0.20",
-  "latestVersion": "1.0.20",
+  "latestVersion": "1.0.21",
   "guestLinkNotice": 1,
   "miniEventId": 1,
   "miniEventStart": "2026-11-27",
@@ -144,5 +144,7 @@
     "2026-11-20|빈이|처음으로 60스테이지 정복|First to clear stage 60|12"
   ],
   "survivalTest": true,
-  "survivalTestEnd": "2026-12-11"
+  "survivalTestEnd": "2026-12-11",
+  "updateText": "1.0.21: 마법사 목소리 · 스토리 · 초반 여정 선물(10스테이지 = 마법사 소환 100회)",
+  "updateTextEn": "1.0.21: Mage voices · Story · Early journey gifts (stage 10 = 100 mage summons)"
 }
