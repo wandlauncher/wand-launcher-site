@@ -144,7 +144,7 @@
     "2026-11-20|빈이|처음으로 60스테이지 정복|First to clear stage 60|12"
   ],
   "survivalTest": true,
-  "survivalTestEnd": "2026-12-11",
+  "survivalTestEnd": "2026-12-16",
   "updateText": "1.0.21: 마법사 목소리 · 스토리 · 초반 여정 선물(10스테이지 = 마법사 소환 100회)",
   "updateTextEn": "1.0.21: Mage voices · Story · Early journey gifts (stage 10 = 100 mage summons)"
 }
