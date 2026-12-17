@@ -3,14 +3,14 @@
   "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
-  "noticeId": 22,
-  "noticeTitle": "1.0.24 업데이트",
-  "noticeTitleEn": "Update 1.0.24",
-  "notice": "★ 1.0.24 업데이트가 나왔어요! 스토어에서 업데이트해 주세요.\n\n초월 궁극기: 마법사 별 ★6 이 되면 궁극기 뒤 보이는 모든 적에게 원소별 마무리 일격이 들어가요.\n방어구 강화: 이제 방어구도 강화할수록 공격력이 올라요 (+5마다 상승폭이 커져요). 그만큼 몬스터 체력이 조금 올랐어요.\n요일 던전: 난이도가 고정돼요 · 쉬움 5 · 보통 20 · 어려움 50스테이지. 보상도 난이도에 맞춰 올렸어요.\n(예전 보통 기록은 쉬움, 예전 어려움 기록은 보통으로 이어져요. 새 어려움은 한 번 이겨야 열려요.)\n별 능력이 고유 능력과 겹치던 마법사는 다른 보너스로 바뀌었어요.\n채팅 입력 중 자판이 글을 가리던 문제를 고쳤어요.\n앱 용량을 줄였어요.\n\n스테이지 재정복(직접 이기면 소환권)은 계속돼요. 감사합니다!",
-  "noticeEn": "* Update 1.0.24 is out! Please update on the store.\n\nTranscendent Ultimate: at Star 6, your ultimate ends with an elemental finisher on every visible enemy.\nArmor upgrades: armor upgrades now raise attack too (bigger gains every +5). Monster HP is slightly higher to match.\nDaily Dungeon: fixed difficulty · Easy Stage 5 · Normal Stage 20 · Hard Stage 50. Rewards raised to match.\n(Old Normal records carry over as Easy and old Hard records as Normal. Win once to open the new Hard.)\nMages whose star perk overlapped their innate perk now get a different bonus.\nFixed the keyboard covering chat while typing.\nSmaller app size.\n\nStage Reconquest (win stages yourself for tickets) continues. Thank you!",
+  "noticeId": 23,
+  "noticeTitle": "공습 정식 출시 · 1.0.24",
+  "noticeTitleEn": "Air Raid Launch · 1.0.24",
+  "notice": "★ 공습 모드 정식 출시! ★\n15스테이지를 깨면 모험 탭 [공습] 에서 할 수 있어요 (입장 활동력 10).\n사방에서 몰려오는 적을 피하며 버티고, 별의 파편으로 성좌판을 키우세요.\n판이 끝나면 '온전한 별'도 받아요 (장비 탭 > 연구 > 별 연구).\n테스트 기간의 공습 기록·별의 파편·성좌판은 안내드린 대로 초기화됐어요. 테스트 참여 보상으로 받은 재화는 그대로예요.\n테스트에 참여해 주신 모든 분께 감사드려요!\n\n★ 1.0.24 업데이트 (스토어에서 꼭 업데이트해 주세요)\n\n초월 궁극기: 마법사 별 ★6 이 되면 궁극기 뒤 보이는 모든 적에게 원소별 마무리 일격이 들어가요.\n방어구 강화: 이제 방어구도 강화할수록 공격력이 올라요 (+5마다 상승폭이 커져요). 그만큼 몬스터 체력이 조금 올랐어요.\n요일 던전: 난이도가 고정돼요 · 쉬움 5 · 보통 20 · 어려움 50스테이지. 보상도 난이도에 맞춰 올렸어요.\n(예전 보통 기록은 쉬움, 예전 어려움 기록은 보통으로 이어져요. 새 어려움은 한 번 이겨야 열려요.)\n별 능력이 고유 능력과 겹치던 마법사는 다른 보너스로 바뀌었어요.\n채팅 입력 중 자판이 글을 가리던 문제를 고쳤어요.\n앱 용량을 줄였어요.\n\n스테이지 재정복(직접 이기면 소환권)은 계속돼요. 감사합니다!",
+  "noticeEn": "* Air Raid mode is officially out! *\nClear Stage 15 to play it from [Air Raid] in the Adventure tab (10 Energy to enter).\nDodge enemies swarming from every side and grow your Star Chart with Star Shards.\nEach run also gives Whole Stars (Gear tab > Research > Star Research).\nAs announced, Air Raid records, Star Shards and Star Chart from the test period have been reset. Rewards from the test stay.\nThank you to everyone who joined the test!\n\n* Update 1.0.24 (please update on the store)\n\nTranscendent Ultimate: at Star 6, your ultimate ends with an elemental finisher on every visible enemy.\nArmor upgrades: armor upgrades now raise attack too (bigger gains every +5). Monster HP is slightly higher to match.\nDaily Dungeon: fixed difficulty · Easy Stage 5 · Normal Stage 20 · Hard Stage 50. Rewards raised to match.\n(Old Normal records carry over as Easy and old Hard records as Normal. Win once to open the new Hard.)\nMages whose star perk overlapped their innate perk now get a different bonus.\nFixed the keyboard covering chat while typing.\nSmaller app size.\n\nStage Reconquest (win stages yourself for tickets) continues. Thank you!",
   "maintenanceText": "",
   "maintenanceTextEn": "",
-  "minVersion": "1.0.22",
+  "minVersion": "1.0.24",
   "latestVersion": "1.0.24",
   "guestLinkNotice": 1,
   "miniEventId": 1,
@@ -144,8 +144,10 @@
   "hallOfFame": [
     "2026-11-20|빈이|처음으로 60스테이지 정복|First to clear stage 60|12"
   ],
-  "survivalTest": true,
+  "survivalOn": true,
+  "survivalSeason": 1,
+  "survivalTest": false,
   "survivalTestEnd": "2026-12-16",
-  "updateText": "1.0.24: 초월 궁극기(★6) · 방어구 강화 공격력 · 요일 던전 고정 난이도",
-  "updateTextEn": "1.0.24: Transcendent Ultimate (Star 6) · Armor upgrade attack · Fixed Daily Dungeon difficulty"
+  "updateText": "1.0.24: 공습 모드 정식 출시 · 초월 궁극기(★6) · 방어구 강화 공격력 · 요일 던전 고정 난이도",
+  "updateTextEn": "1.0.24: Air Raid launch · Transcendent Ultimate (Star 6) · Armor upgrade attack · Fixed Daily Dungeon difficulty"
 }
