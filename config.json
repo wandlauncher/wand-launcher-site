@@ -10,7 +10,7 @@
   "noticeEn": "* Update 1.0.22 is out! Please update on the store.\n\nWe fixed the issue where removing one item dropped your power by dozens of times.\nSame-type effects now add up, and only the big groups multiply.\nYour power number went down a lot, but monster HP was adjusted too, so the stages you can clear are mostly the same.\nLate stages now favor higher mage stars.\nMage stars are now much stronger, and Genesis gear gets extra 'Final Damage'.\nWith Meteor as your main mage, relics like Lightning Battery and Blast Orb and familiars no longer hit several times harder than with other elements.\nAlso new: gear upgrades up to +25, upgrade transfer, reworked daily missions and new weekly missions (5 summon tickets for clearing all), and auto Ultimate in stages for Remove Ads.\nAs a thank-you, everyone gets 100 Mage Summon Tickets in the mailbox! (available in 1.0.22)",
   "maintenanceText": "",
   "maintenanceTextEn": "",
-  "minVersion": "1.0.20",
+  "minVersion": "1.0.22",
   "latestVersion": "1.0.22",
   "guestLinkNotice": 1,
   "miniEventId": 1,
@@ -49,7 +49,8 @@
     "125|2026-11-29|2026-12-31|-|마법사소환:10|소환 오류 사과 보상 (2/3)|게임 서버와 연결하는 과정에서 문제가 생겨, Google 로그인이 안 된 기기에서\n잠시 마법사 소환이 되지 않았어요. 불편을 드려 죄송합니다.\n사과의 마음으로 마법사 소환 30회(우편 3통)를 드려요.\n\n하나씩 받으면 그 자리에서 10회씩 소환되고,\n[모두 받기]로 한 번에 받으면 마법사 소환권 30장으로 들어와요.|Summon issue apology (2/3)|A problem while connecting to the game server briefly blocked summoning\non devices not signed in to Google. We're sorry for the trouble.\nAs an apology, here are 30 Mage Summons (3 letters).\n\nClaim one to summon 10 right away,\nor use Claim All to get 30 Mage Summon Tickets.",
     "126|2026-11-29|2026-12-31|-|마법사소환:10|소환 오류 사과 보상 (3/3)|게임 서버와 연결하는 과정에서 문제가 생겨, Google 로그인이 안 된 기기에서\n잠시 마법사 소환이 되지 않았어요. 불편을 드려 죄송합니다.\n사과의 마음으로 마법사 소환 30회(우편 3통)를 드려요.\n\n하나씩 받으면 그 자리에서 10회씩 소환되고,\n[모두 받기]로 한 번에 받으면 마법사 소환권 30장으로 들어와요.|Summon issue apology (3/3)|A problem while connecting to the game server briefly blocked summoning\non devices not signed in to Google. We're sorry for the trouble.\nAs an apology, here are 30 Mage Summons (3 letters).\n\nClaim one to summon 10 right away,\nor use Claim All to get 30 Mage Summon Tickets.",
     "140|2026-12-01|2026-12-31|-|마법사소환:10|Google 로그인 오류 사과 선물|일부 계정에서 Google 로그인이 되지 않던 문제를 바로잡았어요.\n게스트로 플레이 중이시라면 옵션 > 저장에서 Google 로그인을 눌러 진행을 안전하게 보관해 주세요(처음 연동하면 마법사 소환권 5장).\n불편을 드려 죄송합니다. 마법사 10회 소환을 드려요.|Google sign-in fix apology|We fixed an issue that blocked Google sign-in for some accounts.\nIf you play as a guest, link your Google account in Options > Save.\nSorry for the trouble. Please enjoy 10 free summons.",
-    "141|2026-12-01|2026-12-31|e4e94d7e9141a96a|마법사소환:10,결정:300|제보 감사 선물|Google 로그인 문제를 알려 주셔서 고맙습니다.\n덕분에 모든 분이 로그인할 수 있게 고쳤어요. 작은 감사의 선물을 드려요.|Thanks for your report|Thank you for reporting the Google sign-in issue.\nYour report helped us fix it for everyone."
+    "141|2026-12-01|2026-12-31|e4e94d7e9141a96a|마법사소환:10,결정:300|제보 감사 선물|Google 로그인 문제를 알려 주셔서 고맙습니다.\n덕분에 모든 분이 로그인할 수 있게 고쳤어요. 작은 감사의 선물을 드려요.|Thanks for your report|Thank you for reporting the Google sign-in issue.\nYour report helped us fix it for everyone.",
+    "150|-|2027-01-31|-|마법사소환:100|전투 계산 개편 기념 선물|전투 계산 방식을 새로 바꿨어요.\n전투력 숫자는 줄었지만 깰 수 있는 스테이지는 대체로 비슷해요.\n마법사 별의 힘이 크게 늘었으니 이 소환권으로 마법사를 키워 보세요!|Combat Rework Gift|We reworked how damage is calculated.\nYour power number went down, but the stages you can clear are mostly the same.\nMage stars are now much stronger - use these tickets to grow your mages!"
   ],
   "achievements": [
     "0|CgkI0b7bmfMeEAIQCA",
