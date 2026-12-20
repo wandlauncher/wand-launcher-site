@@ -52,7 +52,12 @@
     "140|2026-12-01|2026-12-31|-|마법사소환:10|Google 로그인 오류 사과 선물|일부 계정에서 Google 로그인이 되지 않던 문제를 바로잡았어요.\n게스트로 플레이 중이시라면 옵션 > 저장에서 Google 로그인을 눌러 진행을 안전하게 보관해 주세요(처음 연동하면 마법사 소환권 5장).\n불편을 드려 죄송합니다. 마법사 10회 소환을 드려요.|Google sign-in fix apology|We fixed an issue that blocked Google sign-in for some accounts.\nIf you play as a guest, link your Google account in Options > Save.\nSorry for the trouble. Please enjoy 10 free summons.",
     "141|2026-12-01|2026-12-31|e4e94d7e9141a96a|마법사소환:10,결정:300|제보 감사 선물|Google 로그인 문제를 알려 주셔서 고맙습니다.\n덕분에 모든 분이 로그인할 수 있게 고쳤어요. 작은 감사의 선물을 드려요.|Thanks for your report|Thank you for reporting the Google sign-in issue.\nYour report helped us fix it for everyone.",
     "150|-|2027-01-31|-|마법사소환:100|전투 계산 개편 기념 선물|전투 계산 방식을 새로 바꿨어요.\n전투력 숫자는 줄었지만 깰 수 있는 스테이지는 대체로 비슷해요.\n마법사 별의 힘이 크게 늘었으니 이 소환권으로 마법사를 키워 보세요!|Combat Rework Gift|We reworked how damage is calculated.\nYour power number went down, but the stages you can clear are mostly the same.\nMage stars are now much stronger - use these tickets to grow your mages!",
-    "151|2026-12-18|2027-01-31|-|마법사소환:30|잦은 업데이트 사과 선물|짧은 기간에 업데이트가 잦아 불편을 드려 죄송합니다.\n마법사 소환권 30장을 드려요.\n상점 > 소환에서 쓸 수 있어요.|Sorry for the frequent updates|We're sorry for the many updates in a short time.\nHere are 30 Mage Summon Tickets.\nUse them in Shop > Summon."
+    "151|2026-12-18|2027-01-31|-|마법사소환:30|잦은 업데이트 사과 선물|짧은 기간에 업데이트가 잦아 불편을 드려 죄송합니다.\n마법사 소환권 30장을 드려요.\n상점 > 소환에서 쓸 수 있어요.|Sorry for the frequent updates|We're sorry for the many updates in a short time.\nHere are 30 Mage Summon Tickets.\nUse them in Shop > Summon.",
+    "160|-|2026-12-31|a21c6f3836b493ad|마법사소환:200|운영 테스트 소환권 (1/5)|운영 테스트용 마법사 소환권이에요.",
+    "161|-|2026-12-31|a21c6f3836b493ad|마법사소환:200|운영 테스트 소환권 (2/5)|운영 테스트용 마법사 소환권이에요.",
+    "162|-|2026-12-31|a21c6f3836b493ad|마법사소환:200|운영 테스트 소환권 (3/5)|운영 테스트용 마법사 소환권이에요.",
+    "163|-|2026-12-31|a21c6f3836b493ad|마법사소환:200|운영 테스트 소환권 (4/5)|운영 테스트용 마법사 소환권이에요.",
+    "164|-|2026-12-31|a21c6f3836b493ad|마법사소환:200|운영 테스트 소환권 (5/5)|운영 테스트용 마법사 소환권이에요."
   ],
   "achievements": [
     "0|CgkI0b7bmfMeEAIQCA",
