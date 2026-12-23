@@ -14,6 +14,7 @@
   "minVersion": "1.0.27",
   "latestVersion": "1.0.27",
   "guestLinkNotice": 1,
+  "miniEvent": "2|2026-12-24|2027-01-06|jump|하늘 계단 점프 축제|Sky Stairs Festival|",
   "miniEventId": 1,
   "miniEventStart": "2026-11-27",
   "miniEventEnd": "2026-12-17",
@@ -35,7 +36,7 @@
   "eventDustPct": 100,
   "coupons": [
     "0|5f866722f620b395a2856874a13765d1c87a704a577243bc1799df4caca3cb2b|200|30000|500|2026-11-21|-|디스코드 오픈 기념",
-    "1|8aa8873013e2871f08f7f3c5865de011a54f24b04a5d17426afe0837bb147d13|0|0|0|-|2027-01-23|검은망고 선물|50|50"
+    "1|8aa8873013e2871f08f7f3c5865de011a54f24b04a5d17426afe0837bb147d13|0|0|0|-|2027-03-24|검은망고 선물|50|50"
   ],
   "devPlayers": ["82C5-0B60-1123"],
   "mails": [
