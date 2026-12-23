@@ -24,9 +24,9 @@
   "leaderboardMiniJump": "CgkI0b7bmfMeEAIQRQ",
   "leaderboardMiniSki": "CgkI0b7bmfMeEAIQQw",
   "hotTimes": [
-    "11:00-13:00|30",
-    "17:00-19:00|30",
-    "20:00-22:00|30"
+    "11:00-13:00|60",
+    "17:00-19:00|60",
+    "20:00-22:00|60"
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.wandlauncher.game",
   "eventName": "",
