@@ -3,16 +3,16 @@
   "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
-  "noticeId": 27,
-  "noticeTitle": "1.0.26 업데이트 · 정기권·월정액 가격 인하",
-  "noticeTitleEn": "Update 1.0.26 · Pass & Monthly Price Cut",
-  "notice": "★ 정기권·월정액 가격 인하 ★\n마법사 정기권 9,900원 → 4,900원\n결정 월정액 5,900원 → 3,900원\n받는 혜택은 그대로예요.\n게임 안 가격 표시는 한동안 예전 가격으로 보일 수 있지만, 결제창에 나오는 새 가격으로 결제돼요. (보통 하루 안에 표시도 바뀌어요)\n\n★ 1.0.26 업데이트 안내 ★\n업데이트가 나왔어요! 스토어에서 꼭 업데이트해 주세요.\n\n새 신화 마법사 4명: 피네아(불) · 레비안(물) · 실바(대지) · 아스칼(바람)\n신화 소환 확률 2배 (한 명당 0.075% → 0.15%)\n픽업주: 매주 신화 마법사 한 명의 확률 2배\n마일리지: 신화 마법사 450 → 300\n빛·어둠 보조 마법사 4명 + 보조 신화 등급, 빛·어둠 조합\n랭킹: 레이드·오늘의 시련(매주) · 무한 도전(매월), 순위에 따라 마법사 소환권·한정 테두리\n  (순위 보상은 레이드·시련은 12월 21일(월) 주부터, 무한 도전은 1월부터 드려요. 이번 주는 순위만 열려요)\n소탕: 하루 4번 누구나 무료, 그 뒤 광고 1번에 3번\n광고 무료 소환: 8시간 → 4시간\n\n바뀐 확률은 확률 안내 페이지에서 볼 수 있어요.\n늘 플레이해 주셔서 감사합니다!",
-  "noticeEn": "* Price cut: Pass & Monthly *\nMage Pass ₩9,900 → ₩4,900\nCrystal Monthly ₩5,900 → ₩3,900\nRewards stay the same.\nThe in-game price may show the old price for a while, but you'll be charged the new price shown in the payment window. (The display usually updates within a day)\n\n* Update 1.0.26 *\nIt's out now! Please update on the store.\n\n4 new Mythic mages: Phinea (Fire) · Levian (Water) · Sylva (Earth) · Askal (Wind)\nMythic summon rate doubled (0.075% → 0.15% each)\nPick-Up Week: one Mythic mage gets double rate each week\nMileage: Mythic mages 450 → 300\n4 Light & Dark support mages + a Mythic support tier, Light & Dark combos\nRankings: Raid & Daily Trial (weekly) · Endless Challenge (monthly), with summon tickets and limited frames by rank\n  (Rewards start with the week of Dec 21 for Raid & Trial, and January for Endless. This week shows rankings only)\nSweep: 4 free a day for everyone, then 3 more per ad\nFree ad summon: 8h → 4h\n\nSee the probability page for the new rates.\nThank you for playing!",
+  "noticeId": 29,
+  "noticeTitle": "1.0.27 업데이트 안내",
+  "noticeTitleEn": "Update 1.0.27",
+  "notice": "★ 1.0.27 업데이트 안내 ★\n업데이트가 나왔어요!\n\n새 스테이지 '천계' 101~125\n마왕 너머, 천국인데 어딘가 이상한 곳이에요. 되살아나는 순례자, 순간이동하는 전령 같은 천사 몬스터와 날아오는 깃털·빛기둥, 탄막을 쏘는 장 보스 다섯이 기다려요.\n101~125스테이지를 직접 처음 이기면 스테이지마다 마법사 소환권 5장!\n새 세트 장비 '하늘의 심판' (101스테이지부터 스테이지 승리·소탕에서) · 천계 업적 7개\n\n새 화면 디자인과 새 소환 연출: 빛나는 카드를 눌러 보세요!\n보조 마법사 신화 확률 2배 (한 명당 0.15% → 0.3%)\n보조 픽업주: 매주 전설 보조 한 명의 확률 2배\n전투 중 적을 누르면 그 적부터 공격해요\n스테이지 정보: 유리·불리 원소와 스테이지 특성을 한눈에\n출석·룰렛의 골드·강화 가루 보상 크게 상향\n작은 화면에서 글씨·버튼이 겹치던 문제 수정\n\n바뀐 확률은 확률 안내 페이지에서 볼 수 있어요.\n늘 플레이해 주셔서 감사합니다!",
+  "noticeEn": "* Update 1.0.27 *\nIt's out now!\n\nNew stages: Heaven 101-125\nBeyond the Demon King lies a heaven that feels a little off. Face angels that revive or teleport, flying feathers and pillars of light, and five chapter bosses with bullet barrages.\nWin each of Stages 101-125 yourself for the first time to get 5 Mage Summon Tickets per stage!\nNew gear set 'Heaven's Judgment' (from stage wins and sweeps, Stage 101 and up) · 7 Heaven achievements\n\nNew look and new summon effects: tap the glowing card!\nMythic support rate doubled (0.15% → 0.3% each)\nSupport Pick-Up: one Legendary support gets double rate each week\nTap an enemy in battle to attack it first\nStage info: good and bad elements and stage traits at a glance\nMuch bigger Gold and Dust from attendance and the roulette\nFixed overlapping text and buttons on small screens\n\nSee the probability page for the new rates.\nThank you for playing!",
   "maintenanceText": "",
   "maintenanceTextEn": "",
   "rankOn": true,
-  "minVersion": "1.0.26",
-  "latestVersion": "1.0.26",
+  "minVersion": "1.0.27",
+  "latestVersion": "1.0.27",
   "guestLinkNotice": 1,
   "miniEventId": 1,
   "miniEventStart": "2026-11-27",
@@ -34,7 +34,8 @@
   "eventGoldPct": 100,
   "eventDustPct": 100,
   "coupons": [
-    "0|5f866722f620b395a2856874a13765d1c87a704a577243bc1799df4caca3cb2b|200|30000|500|2026-11-21|-|디스코드 오픈 기념"
+    "0|5f866722f620b395a2856874a13765d1c87a704a577243bc1799df4caca3cb2b|200|30000|500|2026-11-21|-|디스코드 오픈 기념",
+    "1|8aa8873013e2871f08f7f3c5865de011a54f24b04a5d17426afe0837bb147d13|0|0|0|-|2027-01-23|검은망고 선물|50|50"
   ],
   "devPlayers": ["82C5-0B60-1123"],
   "mails": [
@@ -155,6 +156,6 @@
   "survivalSeason": 1,
   "survivalTest": false,
   "survivalTestEnd": "2026-12-16",
-  "updateText": "1.0.26: 새 신화 마법사 4명 · 신화 확률 2배 · 픽업주 · 빛·어둠 보조 마법사 · 랭킹 · 소탕 무료 4번 · 광고 무료 소환 4시간",
-  "updateTextEn": "1.0.26: 4 new Mythic mages · Mythic rate x2 · Pick-Up Week · Light & Dark support mages · Rankings · 4 free sweeps · Free ad summon every 4h"
+  "updateText": "1.0.27: 천계 101~125스테이지 · 새 화면 디자인과 소환 연출 · 보조 신화 확률 2배 · 보조 픽업주",
+  "updateTextEn": "1.0.27: Heaven Stages 101-125 · New look and summon effects · Mythic support rate x2 · Support Pick-Up"
 }
