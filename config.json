@@ -3,6 +3,8 @@
   "serverMode2": "shadow",
   "serverOnPct": 100,
   "format": 1,
+  "chatNotice": "닉네임 변경: 왼쪽 위 얼굴 누르기 · 디스코드: 옵션 > 정보",
+  "chatNoticeEn": "Rename: tap your face, top left · Discord: Options > Info",
   "noticeId": 31,
   "noticeTitle": "1.0.28 업데이트 안내",
   "noticeTitleEn": "Update 1.0.28",
