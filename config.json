@@ -203,6 +203,7 @@
     "2026-11-20|빈이|처음으로 60스테이지 정복|First to clear stage 60|12"
   ],
   "survivalOn": true,
+  "survivalEnd": "2027-01-10",
   "survivalSeason": 1,
   "survivalTest": false,
   "survivalTestEnd": "2026-12-16",
